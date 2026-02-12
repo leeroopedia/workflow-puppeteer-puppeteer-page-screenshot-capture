@@ -1,0 +1,27 @@
+{
+  "name": "workflow-puppeteer-page-screenshot-capture",
+  "version": "1.0.0",
+  "description": "Capture screenshots of web pages with device emulation, full-page support, and configurable output formats using Puppeteer.",
+  "main": "src/index.js",
+  "scripts": {
+    "capture": "node scripts/capture.js",
+    "capture:fullpage": "node scripts/capture.js --full-page",
+    "capture:device": "node scripts/capture.js --device 'iPhone X'",
+    "capture:batch": "node scripts/batch-capture.js",
+    "test": "node tests/test-capture.js"
+  },
+  "keywords": [
+    "puppeteer",
+    "screenshot",
+    "browser-automation",
+    "device-emulation",
+    "web-capture"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}

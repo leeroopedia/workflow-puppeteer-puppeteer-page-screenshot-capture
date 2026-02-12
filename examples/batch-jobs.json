@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://example.com",
+    "output": "example-desktop.png"
+  },
+  {
+    "url": "https://example.com",
+    "output": "example-iphone.png",
+    "device": "iPhone X",
+    "fullPage": true
+  },
+  {
+    "url": "https://example.com",
+    "output": "example-jpeg.jpg",
+    "type": "jpeg",
+    "quality": 80
+  }
+]

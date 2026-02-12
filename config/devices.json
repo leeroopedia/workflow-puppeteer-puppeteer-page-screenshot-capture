@@ -1,0 +1,18 @@
+{
+  "_comment": "Common device presets. Puppeteer ships with a full device catalog via puppeteer.KnownDevices — these are convenient aliases.",
+  "presets": {
+    "iphone-x": "iPhone X",
+    "iphone-14": "iPhone 14 Pro Max",
+    "ipad": "iPad Pro 11",
+    "pixel-5": "Pixel 5",
+    "galaxy-s9": "Galaxy S9+",
+    "desktop-hd": {
+      "viewport": { "width": 1920, "height": 1080, "deviceScaleFactor": 1 },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "desktop-4k": {
+      "viewport": { "width": 3840, "height": 2160, "deviceScaleFactor": 2 },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+  }
+}

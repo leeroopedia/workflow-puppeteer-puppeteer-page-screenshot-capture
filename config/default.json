@@ -1,0 +1,23 @@
+{
+  "browser": {
+    "headless": true,
+    "args": ["--no-sandbox", "--disable-setuid-sandbox"]
+  },
+  "navigation": {
+    "waitUntil": "networkidle2",
+    "timeout": 30000
+  },
+  "screenshot": {
+    "type": "png",
+    "fullPage": false,
+    "omitBackground": false,
+    "encoding": "binary"
+  },
+  "emulation": {
+    "device": null,
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    }
+  }
+}
